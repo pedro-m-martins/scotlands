@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Walking Tour Glasgow - 2 Horas</title>
+  <style>
+    :root {
+      --primary: #1a365d;
+      --secondary: #d69e2e;
+      --text: #2d3748;
+      --light-bg: #f7fafc;
+      --white: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--light-bg);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #2a4365 100%);
+      color: var(--white);
+      padding: 2.5rem 1rem;
+      text-align: center;
+      border-bottom: 4px solid var(--secondary);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .meta-info {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background-color: rgba(255, 255, 255, 0.2);
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .intro-card {
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      margin-bottom: 2rem;
+      border-left: 4px solid var(--primary);
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background-color: var(--border);
+    }
+
+    .stop {
+      position: relative;
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+      border: 1px solid var(--border);
+    }
+
+    .stop::before {
+      content: '';
+      position: absolute;
+      left: -29px;
+      top: 22px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--secondary);
+      border: 3px solid var(--white);
+      box-shadow: 0 0 0 3px var(--secondary);
+    }
+
+    .stop-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .stop-title {
+      font-size: 1.2rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .stop-time {
+      font-size: 0.85rem;
+      background: #feebc8;
+      color: #c05621;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .stop-walk {
+      font-size: 0.85rem;
+      color: #4a5568;
+      font-style: italic;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .guide-notes {
+      background-color: #ebf8ff;
+      border-left: 3px solid #3182ce;
+      padding: 0.75rem;
+      margin-top: 0.75rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.9rem;
+    }
+
+    .guide-notes strong {
+      color: #2b6cb0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #718096;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      .stop-header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Glasgow Express Self-Guided Tour</h1>
+  <p>"Free Walking Tour" a partir do Holiday Inn Theatreland</p>
+  <div class="meta-info">
+    <span class="badge">⏱ Duração: ~2 Horas</span>
+    <span class="badge">🚶 Distância: ~3.5 km</span>
+    <span class="badge">👟 Ritmo: Moderado</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="intro-card">
+    <h3>Bem-vindos a Glasgow!</h3>
+    <p style="margin-top: 0.5rem;">Este roteiro foi desenhado para vos dar uma visão geral fantástica do centro histórico e cultural de Glasgow, otimizando o tempo. "People Make Glasgow" é o lema da cidade, por isso preparem-se para cruzar caminhos com a arquitetura vitoriana imponente e o icónico humor escocês.</p>
+  </div>
+
+  <div class="timeline">
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">0. Partida: À porta do Hotel</span>
+        <span class="stop-time">00:00</span>
+      </div>
+      <p>Saiam do hotel na West Nile Street e virem imediatamente à direita em direção à <strong>Buchanan Galleries</strong> e ao <strong>Glasgow Royal Concert Hall</strong>. Subam os degraus junto à estátua de Donald Dewar para começar com uma vista ampla da avenida.</p>
+    </div>
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">1. Buchanan Street & The Lighthouse</span>
+        <span class="stop-time">+ 15 min</span>
+      </div>
+      <span class="stop-walk">🚶 Caminhada: 5 min descendo a rua comercial principal.</span>
+      <p>A Buchanan Street é o coração comercial de Glasgow, famosa pelos seus edifícios vitorianos impecavelmente preservados e artistas de rua. Desçam a rua e procurem o beco "Mitchell Lane" à vossa direita para ver o <strong>The Lighthouse</strong>, o primeiro edifício público desenhado pelo famoso arquiteto local Charles Rennie Mackintosh.</p>
+      <div class="guide-notes">
+        <strong>💡 Dica de Guia:</strong> Olhem para cima! A arquitetura acima das montras das lojas modernas conta a história do auge financeiro do império industrial de Glasgow.
+      </div>
+    </div>
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">2. Gallery of Modern Art (GoMA) & Duque de Wellington</span>
+        <span class="stop-time">+ 35 min</span>
+      </div>
+      <span class="stop-walk">🚶 Caminhada: 4 min virando à esquerda para a Royal Exchange Square.</span>
+      <p>Aqui encontramos o edifício neoclássico da GoMA, mas a verdadeira estrela (e o monumento mais fotografado da cidade) fica mesmo em frente: a <strong>estátua equestre do Duque de Wellington</strong>, invariavelmente adornada com um cone de trânsito cor-de-laranja na cabeça.</p>
+      <div class="guide-notes">
+        <strong>🗣 O "Patter" Local:</strong> O cone começou como uma travessura de estudantes nos anos 80. O conselho municipal tentou retirá-lo várias vezes, mas a população recolocava-o sempre. Hoje, é o símbolo oficial do humor e da recusa da autoridade da cidade!
+      </div>
+    </div>
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">3. George Square & City Chambers</span>
+        <span class="stop-time">+ 55 min</span>
+      </div>
+      <span class="stop-walk">🚶 Caminhada: 2 min em direção a Este.</span>
+      <p>A praça central de Glasgow. Está rodeada por estátuas de escoceses ilustres (como Robert Burns e James Watt) e dominada pelo imponente edifício da câmara municipal, o <strong>Glasgow City Chambers</strong>, inaugurado em 1888 pela Rainha Vitória para refletir o estatuto de "Segunda Cidade do Império".</p>
+    </div>
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">4. Glasgow Cathedral & Necropolis</span>
+        <span class="stop-time">+ 1h 25min</span>
+      </div>
+      <span class="stop-walk">🚶 Caminhada: 12-15 min subindo a George St e Duke St (ligeira inclinação).</span>
+      <p>Caminhamos até ao ponto onde a cidade nasceu. A <strong>Catedral de Glasgow</strong> é um exemplo magnífico do gótico escocês e uma das poucas que sobreviveu intacta à Reforma de 1560. Logo atrás, na colina, ergue-se a <strong>Necrópole</strong>, um cemitério vitoriano espetacular inspirado no Père Lachaise de Paris, de onde têm a melhor vista panorâmica da cidade.</p>
+      <div class="guide-notes">
+        <strong>⏱ Gestão de Tempo:</strong> Como o passeio é de 2h, não façam a subida total da Necrópole; caminhem apenas até à ponte e tirem fotos da impressionante colina de monumentos.
+      </div>
+    </div>
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">5. Merchant City & Arte Urbana (Street Art)</span>
+        <span class="stop-time">+ 1h 45min</span>
+      </div>
+      <span class="stop-walk">🚶 Caminhada: 10 min descendo a High Street em direção ao Merchant Quarter.</span>
+      <p>Ao descer, vão entrar em Merchant City, a zona outrora ocupada pelos armazéns dos ricos "Senhores do Tabaco" no século XVIII. Hoje é um bairro vibrante cheio de cafés e bares. No caminho, fiquem atentos às empenas dos prédios: Glasgow tem uma rota de murais gigantes de Arte Urbana impressionantes (procurem o famoso mural de <i>São Mungo modernos</i> na High Street).</p>
+    </div>
+
+    <div class="stop">
+      <div class="stop-header">
+        <span class="stop-title">6. Regresso ao Hotel (Via Royal Exchange)</span>
+        <span class="stop-time">2h 00min</span>
+      </div>
+      <span class="stop-walk">🚶 Caminhada: 12 min subindo de volta pela Queen Street ou Buchanan Street.</span>
+      <p>Subam de regresso em direção ao norte. Podem aproveitar para fazer uma paragem rápida no icónico <strong>Willow Tea Rooms</strong> na Buchanan Street para ver mais pormenores de Mackintosh, terminando o circuito mesmo à porta do vosso hotel no Theatreland.</p>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>People Make Glasgow • Bom passeio! 🏴󠁧󠁢󠁳󠁣󠁴󠁿</p>
+</footer>
+
+</body>
+</html>
